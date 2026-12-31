@@ -18,7 +18,7 @@
 - **Currently:** DSA in Java
 
 ### 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/aayush-dhani-3597a83a6
+- LinkedIn: https://www.linkedin.com/in/aayush-dhani
 
 ---
 ⭐ *Consistency > Motivation - Daily 1 DSA Question*
