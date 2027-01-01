@@ -13,7 +13,7 @@
 ### 🛠️ Tech I'm Learning
 - **Languages:** Java, C
 - **Frameworks:** Spring Boot
-- **Tools:** Git, GitHub, VS Code, Docker, Linux
+- **Tools:** Git, GitHub, IntelliJ, Docker, Linux
 - **Database:** PostgreSQL
 - **Currently:** DSA in Java
 
