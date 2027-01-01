@@ -8,7 +8,7 @@
 - 🎓 B.Tech Computer Science and Engineering (Data Science and Analytics) - Delhi Technological University
 - 💻 Currently learning **Java, DSA, Git & GitHub**
 - 🌱 Focused on building strong fundamentals + real projects
-- 🎯 Goal: Crack a good internship
+- 🎯 Goal: Strong DSA for Internships & Placements
 
 ### 🛠️ Tech I'm Learning
 - **Languages:** Java, C
